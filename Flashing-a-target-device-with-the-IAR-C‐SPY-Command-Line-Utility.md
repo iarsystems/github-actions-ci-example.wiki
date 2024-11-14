@@ -18,7 +18,7 @@ The IAR C-SPY Command Line utility offers an special option that can be used for
 
 ## Example
 
-In the example below, the IAR I-jet is used for performing a step in which a ST STM32F407VG target device is flashed with the `project.out` program:
+In the example below, the IAR [I-jet](http://iar.com/ijet) is used for performing a step in which a ST [STM32F407VG](https://www.st.com/en/microcontrollers-microprocessors/stm32f407vg.html) target device is flashed with the `project.out` program:
 ```yaml
       - name: Flash the target
         run: |
