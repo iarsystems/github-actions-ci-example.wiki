@@ -22,9 +22,9 @@ In the example below, the IAR I-jet is used for performing a step in which a ST 
 ```yaml
       - name: Flash the target
         run: |
-             $COMMON_DIR/CSpyBat \
-               $TARGET_DIR/libarmPROC.so \
-               $TARGET_DIR/libarmJET.so \
+             /opt/iarsystems/bxarm/common/bin/CSpyBat \
+               /opt/iarsystems/bxarm/arm/bin/libarmPROC.so \
+               /opt/iarsystems/bxarm/arm/bin/libarmJET.so \
                --plugin=$TARGET_DIR/libarmLibsupportUniversal.so \
                --flash_loader=/opt/iarsystems/bxarm/arm/config/flashloader/ST/FlashSTM32F4xxx.board \
                --debug_file=project/EWARM/Debug/Exe/project.out \
