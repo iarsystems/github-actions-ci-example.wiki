@@ -1,0 +1,1 @@
+This is the _bx-github-ci_ wiki. Back to [Wiki Home](https://github.com/IARSystems/bx-github-ci/wiki)
