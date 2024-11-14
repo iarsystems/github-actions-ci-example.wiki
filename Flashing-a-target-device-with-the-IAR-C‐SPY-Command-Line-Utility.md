@@ -25,7 +25,7 @@ In the example below, the IAR [I-jet](http://iar.com/ijet) is used for performin
              /opt/iarsystems/bxarm/common/bin/CSpyBat \
                /opt/iarsystems/bxarm/arm/bin/libarmPROC.so \
                /opt/iarsystems/bxarm/arm/bin/libarmJET.so \
-               --plugin=$TARGET_DIR/libarmLibsupportUniversal.so \
+               --plugin=/opt/iarsystems/bxarm/arm/bin/libarmLibsupportUniversal.so \
                --flash_loader=/opt/iarsystems/bxarm/arm/config/flashloader/ST/FlashSTM32F4xxx.board \
                --debug_file=project/EWARM/Debug/Exe/project.out \
                --download_only \
