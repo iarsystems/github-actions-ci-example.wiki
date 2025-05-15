@@ -1,1 +1,1 @@
-This is the _bx-github-ci_ wiki. Back to [Wiki Home](https://github.com/IARSystems/bx-github-ci/wiki)
+This is the _github-actions-ci-example_ wiki. Back to [Home](https://github.com/iarsystems/github-actions-ci-example/wiki).
